@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T14:30:26.664Z",
+  "updated_at": "2026-12-12T07:31:29.742Z",
   "registrars": [
     "porkbun"
   ],
@@ -261,11 +261,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 3907,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "year1_usd_cents": 3896,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -273,11 +273,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 3907,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "year1_usd_cents": 3896,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -286,10 +286,10 @@
         {
           "registrar": "porkbun",
           "year1_usd_cents": 3635,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -309,11 +309,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 3907,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "year1_usd_cents": 3896,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -321,11 +321,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 3907,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "year1_usd_cents": 3896,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -334,10 +334,10 @@
         {
           "registrar": "porkbun",
           "year1_usd_cents": 3635,
-          "renewal_usd_cents": 3907,
-          "transfer_usd_cents": 3907,
+          "renewal_usd_cents": 3896,
+          "transfer_usd_cents": 3896,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -5121,11 +5121,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 1044,
-          "renewal_usd_cents": 1044,
-          "transfer_usd_cents": 1044,
+          "year1_usd_cents": 1042,
+          "renewal_usd_cents": 1042,
+          "transfer_usd_cents": 1042,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T06:40:47.441Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -5133,11 +5133,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 1044,
-          "renewal_usd_cents": 1044,
-          "transfer_usd_cents": 1044,
+          "year1_usd_cents": 1042,
+          "renewal_usd_cents": 1042,
+          "transfer_usd_cents": 1042,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T06:40:47.441Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10533,11 +10533,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 795,
-          "renewal_usd_cents": 795,
+          "year1_usd_cents": 789,
+          "renewal_usd_cents": 789,
           "transfer_usd_cents": 0,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T23:53:43.008Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10545,11 +10545,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 795,
-          "renewal_usd_cents": 795,
+          "year1_usd_cents": 789,
+          "renewal_usd_cents": 789,
           "transfer_usd_cents": 0,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T23:53:43.008Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10581,11 +10581,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 795,
-          "renewal_usd_cents": 795,
+          "year1_usd_cents": 789,
+          "renewal_usd_cents": 789,
           "transfer_usd_cents": 0,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T23:53:43.008Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10593,11 +10593,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 742,
-          "renewal_usd_cents": 742,
-          "transfer_usd_cents": 742,
+          "year1_usd_cents": 739,
+          "renewal_usd_cents": 739,
+          "transfer_usd_cents": 739,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T23:53:43.008Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10605,11 +10605,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 862,
-          "renewal_usd_cents": 912,
+          "year1_usd_cents": 860,
+          "renewal_usd_cents": 905,
           "transfer_usd_cents": 898,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-11T14:30:26.664Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
@@ -10917,11 +10917,11 @@
       "prices": [
         {
           "registrar": "porkbun",
-          "year1_usd_cents": 1975,
-          "renewal_usd_cents": 1696,
+          "year1_usd_cents": 1969,
+          "renewal_usd_cents": 1691,
           "transfer_usd_cents": 0,
           "url": "https://porkbun.com",
-          "price_updated_at": "2026-12-10T23:53:43.008Z"
+          "price_updated_at": "2026-12-12T07:31:29.742Z"
         }
       ]
     },
